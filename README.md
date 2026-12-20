@@ -15,8 +15,8 @@
 
 ## Автор
 
-doker69
+Pr13rak9
 
 ## Репозиторий
 
-https://github.com/doker69/ono-tebe-nado-ad
+https://github.com/Pr13rak9/ono-tebe-nado
